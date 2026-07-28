@@ -1,0 +1,50 @@
+.hf-forja-page {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - var(--navbar-h) - 64px); /* 64px = padding de .hf-content (32px arriba + 32px abajo) */
+}
+
+.hf-forja-body {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 220px 1fr 300px;
+  gap: 14px;
+}
+
+.hf-forja-explorer {
+  background: var(--hf-panel);
+  border: 1px solid var(--hf-border);
+  border-radius: var(--radius-md);
+  overflow-y: auto;
+}
+
+.hf-forja-center {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.hf-forja-editor-wrap {
+  flex: 3;
+  min-height: 0;
+}
+
+.hf-forja-terminal-wrap {
+  flex: 2;
+  min-height: 0;
+}
+
+.hf-forja-screen {
+  min-width: 0;
+}
+
+@media (max-width: 1100px) {
+  .hf-forja-body {
+    grid-template-columns: 200px 1fr;
+  }
+  .hf-forja-screen {
+    display: none;
+  }
+}

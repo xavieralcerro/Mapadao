@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/*
+  PROYECTO HEFESTO — Design tokens
+  Concepto: una plataforma de ciberseguridad como "fragua" digital.
+  Paleta: negro (metal/carbón) + rojo (brasa) + naranja (llama).
+*/
+
+:root {
+  /* Superficies */
+  --hf-bg: #0d0d0d;
+  --hf-panel: #161616;
+  --hf-panel-raised: #1f1f1f;
+  --hf-border: #2b2b2b;
+  --hf-border-soft: #212121;
+
+  /* Acentos */
+  --hf-ember: #e0272d;
+  --hf-ember-dim: #a81e23;
+  --hf-ember-soft: rgba(224, 39, 45, 0.14);
+  --hf-spark: #ff8c1a;
+  --hf-spark-soft: rgba(255, 140, 26, 0.12);
+
+  /* Texto */
+  --hf-text: #e8e6e1;
+  --hf-text-muted: #8b9099;
+  --hf-text-dim: #565c66;
+
+  /* Tipografía */
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Forma / movimiento */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --transition: 180ms ease;
+  --sidebar-w: 240px;
+  --sidebar-w-collapsed:64px;
+  --navbar-h: 64px;
+}
+
+/* Modo claro — se activa cuando ThemeContext pone data-theme="light" en <html> */
+[data-theme='light'] {
+  --hf-bg: #f7f5f3;
+  --hf-panel: #ffffff;
+  --hf-panel-raised: #f0eeec;
+  --hf-border: #e2dfdb;
+  --hf-border-soft: #ececea;
+
+  --hf-ember: #d81b23;
+  --hf-ember-dim: #a81318;
+  --hf-ember-soft: rgba(216, 27, 35, 0.1);
+  --hf-spark: #e07a00;
+  --hf-spark-soft: rgba(224, 122, 0, 0.1);
+
+  --hf-text: #1c1c1c;
+  --hf-text-muted: #57565a;
+  --hf-text-dim: #8a8988;
+}

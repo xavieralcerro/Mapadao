@@ -1,0 +1,66 @@
+.hf-filelist {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hf-filelist-empty {
+  color: var(--hf-text-dim);
+  font-size: 13px;
+}
+
+.hf-filelist-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--hf-border-soft);
+  background: var(--hf-panel-raised);
+}
+
+.hf-filelist-icon {
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.hf-filelist-source .hf-filelist-icon { color: var(--hf-spark); }
+.hf-filelist-executable .hf-filelist-icon { color: var(--hf-ember); }
+.hf-filelist-unknown .hf-filelist-icon { color: var(--hf-text-dim); }
+
+.hf-filelist-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.hf-filelist-name {
+  font-size: 13px;
+  color: var(--hf-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hf-filelist-meta {
+  font-size: 11px;
+  color: var(--hf-text-dim);
+  font-family: var(--font-mono);
+}
+
+.hf-filelist-remove {
+  background: transparent;
+  border: none;
+  color: var(--hf-text-dim);
+  cursor: pointer;
+  font-size: 15px;
+  padding: 4px;
+  flex-shrink: 0;
+}
+
+.hf-filelist-remove:hover {
+  color: var(--hf-ember);
+}

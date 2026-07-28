@@ -1,0 +1,35 @@
+.hf-screen-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--hf-bg);
+  border: 1px solid var(--hf-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.hf-screen-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  font-size: 12px;
+  color: var(--hf-text-muted);
+  border-bottom: 1px solid var(--hf-border-soft);
+  background: var(--hf-panel);
+}
+
+.hf-screen-body {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.hf-screen-placeholder {
+  color: var(--hf-text-dim);
+  font-size: 12.5px;
+  text-align: center;
+  max-width: 240px;
+}

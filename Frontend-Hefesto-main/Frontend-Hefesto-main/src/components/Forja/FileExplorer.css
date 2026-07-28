@@ -1,0 +1,42 @@
+.hf-explorer {
+  font-size: 12.5px;
+  padding: 6px 0;
+}
+
+.hf-explorer-empty {
+  font-size: 12px;
+  color: var(--hf-text-dim);
+  padding: 10px 12px;
+}
+
+.hf-explorer-folder,
+.hf-explorer-file {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  color: var(--hf-text-muted);
+  cursor: pointer;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.hf-explorer-folder:hover,
+.hf-explorer-file:hover {
+  background: var(--hf-panel-raised);
+  color: var(--hf-text);
+}
+
+.hf-explorer-file-active {
+  background: var(--hf-ember-soft);
+  color: var(--hf-text);
+}
+
+.hf-explorer-icon {
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.hf-explorer-file-active .hf-explorer-icon {
+  color: var(--hf-ember);
+}

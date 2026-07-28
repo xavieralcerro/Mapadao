@@ -1,0 +1,41 @@
+.hf-shell {
+  display: flex;
+  min-height: 100vh;
+  background: var(--hf-bg);
+  color: var(--hf-text);
+  font-family: var(--font-body);
+}
+
+.hf-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  margin-left: var(--sidebar-w);
+  transition: margin-left var(--transition);
+}
+
+/* Colapsado a mano con el botón del propio Sidebar */
+.hf-shell-collapsed .hf-main {
+  margin-left: var(--sidebar-w-collapsed);
+}
+
+/* Pantallas medianas: modo solo-íconos automático */
+@media (max-width: 900px) {
+  .hf-main {
+    margin-left: var(--sidebar-w-collapsed);
+  }
+}
+
+/* Pantallas chicas: panel deslizante, sin espacio reservado */
+@media (max-width: 700px) {
+  .hf-main,
+  .hf-shell-collapsed .hf-main {
+    margin-left: 0;
+  }
+}
+
+.hf-content {
+  flex: 1;
+  padding: 32px 40px;
+}

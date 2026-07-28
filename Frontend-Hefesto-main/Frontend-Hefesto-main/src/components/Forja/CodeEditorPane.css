@@ -1,0 +1,43 @@
+.hf-editor-pane {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--hf-bg);
+  border: 1px solid var(--hf-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.hf-editor-tab {
+  padding: 8px 14px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--hf-text-muted);
+  border-bottom: 1px solid var(--hf-border-soft);
+  background: var(--hf-panel);
+}
+
+.hf-editor-placeholder {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--hf-text-dim);
+  font-size: 13px;
+  padding: 20px;
+  text-align: center;
+}
+
+.hf-editor-textarea {
+  flex: 1;
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  resize: none;
+  color: var(--hf-text);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.6;
+  padding: 14px;
+}
